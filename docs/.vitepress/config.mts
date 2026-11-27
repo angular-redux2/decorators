@@ -9,7 +9,7 @@ import { defineVersionedConfig } from '@viteplus/versions';
  */
 
 export default defineVersionedConfig({
-    title: 'angular-redux2/decorators',
+    title: 'decorators',
     base: '/decorators/',
     description: 'The 5.x @Select, @Dispatch, and @Substore decorators on top of the @angular-redux2/store 6 signal store',
     head: [
