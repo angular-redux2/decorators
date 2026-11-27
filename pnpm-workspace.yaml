@@ -1,0 +1,7 @@
+allowBuilds:
+    'lmdb': false
+    'esbuild': true
+    '@parcel/watcher': false
+    'msgpackr-extract': false
+minimumReleaseAgeExclude:
+  - '@angular-redux2/store@6.0.1'
